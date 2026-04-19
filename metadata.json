@@ -1,0 +1,6 @@
+{
+  "name": "The 50-Day Siege",
+  "description": "A standalone web application to manage a strict study mission from April 20 to June 12, 2026. Syncs with Fadhliya prayer times.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
